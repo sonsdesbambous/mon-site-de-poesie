@@ -38,13 +38,13 @@ traductions:
       Deux fleurs s’ouvrent jointes sur une seule tige,
       Ô cette nuit première où nous sommes unis.
 
-      Les eucharis m’aident à confier mon amour
-      Et, pour nous, restent fleuris cinq veilles durant.
+      Les eucharis portent l’aveu de mon amour
+      Et, pour nous, restent en fleurs cinq veilles durant.
       À la première, la lune éclaire doucement,
       Vers la cinquième, passionnée, elle se retourne...
 
       Depuis ce jour-là, j’aime ces fleurs d’eucharis,
-      Leur absence me laisse le cœur en langueur.
+      Sans elles, mes jours s’étirent dans la langueur.
       À chaque floraison, elles offrent leur blancheur,
       Et moi de revenir à ces fleurs d’eucharis.
     note_traducteur: Dans la tradition vietnamienne, la nuit se divise en cinq
