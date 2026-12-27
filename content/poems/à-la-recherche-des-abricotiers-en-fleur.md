@@ -38,7 +38,7 @@ traductions:
       Arrivé au sommet de la pente, l’on s’assoit,
       Regardant les nuages couler sous les pieds – on lâche un rire.
 
-      Oui, la vie connait des hauts et des bas ;
+      Oui, la vie connaît des hauts et des bas ;
       Après tout, porter une brassée de rosée – plus que léger. 
       Le cri du cerf s’allie au soleil sur le flanc de montagne ;
       L’âme est moitié citadine, moitié portée aux nuages.
