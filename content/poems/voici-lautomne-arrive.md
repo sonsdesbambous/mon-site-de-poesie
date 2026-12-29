@@ -44,7 +44,7 @@ traductions:
       Ces barques ont de moins en moins de passagers…
 
       Les nuages dérivent, les oiseaux s’éloignent,
-      L’atmosphère s’alourdit au moment d’adieu.
+      L’atmosphère s’alourdit du chagrin des adieux.
       Quelques jeunes filles, adossées à la porte,
       Plongent le regard au loin, l’air triste et songeur.
 extrait: Les saules pleureurs se penchent tristement en deuil, | De leurs
