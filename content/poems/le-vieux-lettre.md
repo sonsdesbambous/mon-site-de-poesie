@@ -57,7 +57,7 @@ traductions:
       Cette année, de nouveau les pêchers fleurissent,
       Nous ne retrouvons plus le vieux lettré d’antan.
       Ô vous autres, tous ces visages de jadis,
-      Où errent-elles vos âmes en ce moment ?
+      Où errent-elles, vos âmes, en ce moment ?
 extrait: ""
 date: 2026-05-20
 draft: false
