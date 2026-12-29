@@ -31,7 +31,7 @@ traductions:
       Les saules pleureurs se penchent tristement en deuil,
       De leurs cheveux ruissellent des milliers de larmes.
       Voici l’automne arrivé - le voici au seuil
-      Dans sa robe abricot tissée des feuilles d’arbre.
+      Dans sa robe abricot tissée de feuilles d’arbre.
 
       Et plus d’une de ces fleurs est déjà tombée,
       Dans le jardin, le rouge grignote le vert.
