@@ -34,14 +34,14 @@ traductions:
 
       Hanoï nocturne
       La mélodie paisible résonne sous le dôme de feuillage sombre
-      Des feuilles de pancovier courbées – des cerf-volants verts
+      Des feuilles de pancovier courbées – des cerfs-volants verts
       Ondulent avant de se jeter dans l’immensité des airs
 
       Hanoï nocturne
       Les doigts vacillent
       Les touches du piano brûlent
       La bougie
-      S’épuise pour que la voix chantante
+      S’épuise pour que le chant
       Tombe sereinement
 extrait: Et puis la bougie s’allume | Et puis les lèvres frémissent | Et puis
   les doigts glissent sur les touches du piano
